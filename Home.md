@@ -1,4 +1,4 @@
-Welcome to the aglab !
+Welcome to the aglab !  
 "AGLab(エージ－ラボ)"はアナログゲームのための開発環境であり、フレームワークです。
 
 # 開発の目的
