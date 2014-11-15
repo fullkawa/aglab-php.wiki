@@ -13,6 +13,11 @@ Welcome to the aglab !
 * オンラインテストプレイツールとして使いたい。
 * テストプレイ(オフライン)用のカードデータを出力したい。
 
+# ドキュメント一覧
+
+* [AGLab DesignersGuide](https://github.com/fullkawa/aglab/wiki/AGLab-DesignersGuide)：ゲームデザイナー向けのドキュメント
+* [AGLab DevelpersGuide](https://github.com/fullkawa/aglab/wiki/AGLab-DevelopersGuide)：AGLabの開発をしたい方向けのドキュメント
+
 # ロードマップ
 
 [Milestones](https://github.com/fullkawa/aglab/milestones)をご覧下さい。
