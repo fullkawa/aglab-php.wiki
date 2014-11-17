@@ -24,6 +24,8 @@ PuTTYなどフリーのsshクライアントを使ってログインすること
 PuTTYを使う場合はppk形式に秘密鍵ファイルが必要となりますので、PuTTYgenを使って変換してください。  
 変換元の秘密鍵ファイルは、"C:\Users\(あなたのユーザ名)\.vagrant.d\insecure_private_key"です。
 
+ログインユーザ名は"vagrant"です。
+
 ## cakeコマンドの実行方法
 
 `bake`等のcakeコマンドは以下のようにお使いください。
