@@ -23,6 +23,21 @@ AGLabを使ってオリジナルゲームを作るためには以下のソフト
 必要なければ、[制作開始！](#%E5%88%B6%E4%BD%9C%E9%96%8B%E5%A7%8B)まで読み飛ばしても構いません。
 
 *執筆中*
+
 ## 制作開始！
 
-1.
+*執筆中*
+
+## 自動テストプレイ
+
+1.TestPlayデータを作成する。これで何回のテストプレイを行うか、定義します。
+
+2.プレイデータを作成する。※TODO:バッチによる自動実行
+```
+vagrant@precise32:/vagrant/app$ php -q Console/cake.php -working /vagrant/app MakePlay
+```
+
+3.テストプレイ実行。※TODO:バッチによる自動実行
+```
+vagrant@precise32:/vagrant/app$ php -q Console/cake.php -working /vagrant/app DoPlay
+```
